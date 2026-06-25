@@ -58,6 +58,7 @@ return [
     'email' => 'Alamat Email',
     'email_placeholder' => 'Masukkan alamat email aktif',
     'email_help' => 'Email ini digunakan untuk masuk, verifikasi status, dan reset password.',
+    'email_help_no_password' => 'Email ini digunakan untuk verifikasi dan pengecekan status pendaftaran Anda.',
     'password' => 'Kata Sandi',
     'password_placeholder' => 'Buat kata sandi baru',
     'password_requirements' => 'Minimal 8 karakter dengan kombinasi huruf besar, huruf kecil, angka, dan karakter khusus (@$!%*?&).',
@@ -101,6 +102,10 @@ return [
     'email_already_registered' => 'Alamat email ini sudah terdaftar dalam sistem.',
     'registration_success' => 'Pendaftaran Anda berhasil dikirim!',
     'registration_failed' => 'Terjadi kesalahan saat menyimpan pendaftaran. Silakan coba lagi.',
+    'payment_not_allowed_yet' => 'Pendaftaran Anda belum diverifikasi. Silakan tunggu konfirmasi dari tim kami sebelum melakukan pembayaran.',
+    'payment_already_completed' => 'Pembayaran Anda sudah tercatat sebagai lunas.',
+    'payment_proof_uploaded' => 'Pembayaran anda sedang diverifikasi, anda akan diinformasikan lebih lanjut.',
+    'payment_proof_failed' => 'Terjadi kesalahan saat mengunggah bukti pembayaran. Silakan coba lagi.',
     'registration_not_found' => 'Data pendaftaran tidak ditemukan. Pastikan email dan nomor identitas benar.',
 
     // Verification / Login

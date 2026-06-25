@@ -43,7 +43,7 @@
                         <span class="cta-subtitle">Individual Registration</span>
                     </span>
                 </a>
-                <a href="{{ route('page.show', ['locale' => $current_locale, 'slug' => 'process']) }}" class="cta-btn cta-group">
+                <!-- <a href="{{ route('page.show', ['locale' => $current_locale, 'slug' => 'process']) }}" class="cta-btn cta-group">
                     <span class="cta-icon">👥</span>
                     <span class="cta-text">
                         <span class="cta-title">
@@ -51,7 +51,7 @@
                         </span>
                         <span class="cta-subtitle">Group Registration</span>
                     </span>
-                </a>
+                </a> -->
                 <a href="{{ route('page.show', ['locale' => $current_locale, 'slug' => 'overview']) }}" class="cta-btn cta-results">
                     <span class="cta-icon">🔍</span>
                     <span class="cta-text">
@@ -61,13 +61,13 @@
                         <span class="cta-subtitle">Exam Score Verification</span>
                     </span>
                 </a>
-                <a href="{{ route('page.show', ['locale' => $current_locale, 'slug' => 'process']) }}" class="cta-btn cta-ticket">
-                    <span class="cta-icon">🖨️</span>
+                <a href="{{ route('registration.verify', ['locale' => $current_locale]) }}" class="cta-btn cta-ticket">
+                    <span class="cta-icon">🔍</span>
                     <span class="cta-text">
                         <span class="cta-title">
-                            @if($current_locale === 'en') Print Exam Ticket @elseif($current_locale === 'ja') 受験票印刷 @else Cetak Kartu Ujian @endif
+                            @if($current_locale === 'en') Cek Status Pendaftaran @elseif($current_locale === 'ja') 受験票印刷 @else Cetak Status Pendaftaran @endif
                         </span>
-                        <span class="cta-subtitle">Print Admission Ticket</span>
+                        <span class="cta-subtitle">Cek Status Pendaftaran</span>
                     </span>
                 </a>
             </div>

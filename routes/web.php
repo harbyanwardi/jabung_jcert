@@ -25,6 +25,7 @@ Route::prefix('{locale}')->whereIn('locale', ['id', 'en', 'ja'])->group(function
     Route::get('/registration/success/{id}', [IndividualRegistrationController::class, 'success'])->name('registration.success');
     Route::get('/registration/verify', [IndividualRegistrationController::class, 'verify'])->name('registration.verify');
     Route::post('/registration/verify', [IndividualRegistrationController::class, 'checkStatus'])->name('registration.check-status');
+    Route::post('/registration/upload-payment', [IndividualRegistrationController::class, 'uploadPaymentProof'])->name('registration.upload-payment');
 
     Route::get('/{slug}', [FrontendController::class, 'page'])->name('page.show');
 });

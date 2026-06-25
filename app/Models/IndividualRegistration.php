@@ -27,6 +27,11 @@ class IndividualRegistration extends Model
         'status',
         'payment_status',
         'payment_date',
+        'payment_proof',
+        'payment_proof_name',
+        'payment_amount',
+        'payment_verification_status',
+        'payment_proof_uploaded_at',
         'ticket_generated_at',
         'exam_location_id',
         'exam_date',
@@ -37,6 +42,7 @@ class IndividualRegistration extends Model
         'date_of_birth' => 'date',
         'payment_date' => 'datetime',
         'ticket_generated_at' => 'datetime',
+        'payment_proof_uploaded_at' => 'datetime',
     ];
 
     protected $hidden = [
