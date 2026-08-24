@@ -239,7 +239,7 @@
                                         @if($registration->payment_amount)
                                             Rp {{ number_format($registration->payment_amount, 0, ',', '.') }}
                                         @else
-                                            Rp 350.000
+                                            Rp 400.000
                                         @endif
                                     </h3>
                                     <small class="text-muted">per peserta (sudah termasuk biaya administrasi)</small>

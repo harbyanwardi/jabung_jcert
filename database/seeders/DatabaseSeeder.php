@@ -56,9 +56,9 @@ class DatabaseSeeder extends Seeder
                     'ja' => '試験概要・料金',
                 ],
                 'content' => [
-                    'id' => '<h3>Ikhtisar Pelaksanaan Ujian</h3><p>J-Cert diselenggarakan secara berkala di Indonesia. Ujian ini terbagi menjadi beberapa tingkatan:</p><ul><li><strong>Tingkat Master (A):</strong> Setara N1. Biaya: Rp 500.000</li><li><strong>Tingkat Menengah (B):</strong> Setara N2. Biaya: Rp 450.000</li><li><strong>Tingkat Dasar Lanjut (C):</strong> Setara N3. Biaya: Rp 400.000</li><li><strong>Tingkat Pemula (D):</strong> Setara N4/N5. Biaya: Rp 350.000</li></ul>',
-                    'en' => '<h3>Test Overview</h3><p>J-Cert is held regularly in Indonesia. The exam is divided into several levels:</p><ul><li><strong>Master Level (A):</strong> Equivalent to N1. Fee: IDR 500,000</li><li><strong>Intermediate Level (B):</strong> Equivalent to N2. Fee: IDR 450,000</li><li><strong>Pre-Intermediate Level (C):</strong> Equivalent to N3. Fee: IDR 400,000</li><li><strong>Beginner Level (D):</strong> Equivalent to N4/N5. Fee: IDR 350,000</li></ul>',
-                    'ja' => '<h3>試験概要</h3><p>J-Certはインドネシアで定期的に開催されています。試験はいくつかのレベルに分かれています。</p><ul><li><strong>マスターレベル（A）：</strong> N1相当。料金：500,000ルピア</li><li><strong>中級レベル（B）：</strong> N2相当。料金：450,000ルピア</li><li><strong>準中級レベル（C）：</strong> N3相当。料金：400,000ルピア</li><li><strong>初級レベル（D）：</strong> N4/N5相当。料金：350,000ルピア</li></ul>',
+                    'id' => '<h3>Ikhtisar & Biaya Pelaksanaan Ujian</h3><p>J-Cert diselenggarakan secara berkala di Indonesia untuk semua tingkatan (Master, Menengah, Dasar Lanjut, dan Pemula). Biaya pendaftaran ujian untuk semua tingkatan adalah sama, yaitu sebesar <strong>Rp 400.000</strong> per peserta.</p>',
+                    'en' => '<h3>Test Overview & Fees</h3><p>J-Cert is held regularly in Indonesia for all levels (Master, Intermediate, Pre-Intermediate, and Beginner). The registration fee for all levels is the same, which is <strong>IDR 400,000</strong> per candidate.</p>',
+                    'ja' => '<h3>試験概要・料金</h3><p>J-Certはインドネシアで定期的に開催され、すべてのレベル（マスター、中級、準中級、初級）を対象としています。受験料金はすべてのレベルで一律 <strong>400,000ルピア</strong> です。</p>',
                 ]
             ],
             [

@@ -183,62 +183,27 @@
             <div class="centers-box">
                 <div class="widget-header">
                     <h3>
-                        @if($current_locale === 'en') J-Cert Official Test Centers in Indonesia @elseif($current_locale === 'ja') インドネシア国内のJ-Cert公式試験会場 @else Tempat Ujian Resmi J-Cert di Indonesia (National Test Centers) @endif
+                        @if($current_locale === 'en') J-Cert Official Test Center in Indonesia @elseif($current_locale === 'ja') インドネシア国内のJ-Cert公式試験会場 @else Tempat Ujian Resmi J-Cert di Indonesia @endif
                     </h3>
                 </div>
-                <div class="centers-grid">
-                    <div class="center-col">
-                        <h4>DKI Jakarta</h4>
-                        <ul>
-                            <li>Jakarta Selatan</li>
-                            <li>Jakarta Timur</li>
-                            <li>Pusat Pelatihan LPK</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Jawa Barat</h4>
-                        <ul>
-                            <li>Bandung</li>
-                            <li>Bekasi</li>
-                            <li>Depok</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Jawa Tengah & DIY</h4>
-                        <ul>
-                            <li>Semarang</li>
-                            <li>Yogyakarta</li>
-                            <li>Surakarta</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Jawa Timur</h4>
-                        <ul>
-                            <li>Surabaya</li>
-                            <li>Malang</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Sumatera</h4>
-                        <ul>
-                            <li>Medan</li>
-                            <li>Palembang</li>
-                            <li>Padang</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Bali & Nusa Tenggara</h4>
-                        <ul>
-                            <li>Denpasar</li>
-                            <li>Mataram</li>
-                        </ul>
-                    </div>
-                    <div class="center-col">
-                        <h4>Sulawesi & Kalimantan</h4>
-                        <ul>
-                            <li>Makassar</li>
-                            <li>Banjarmasin</li>
-                        </ul>
+
+                <div class="centers-single-container" style="background: linear-gradient(180deg, #f5f9fc 0%, #eef5fa 100%); padding: 30px; display: flex; justify-content: center; align-items: center;">
+                    <div class="center-col single-center" style="max-width: 600px; width: 100%; text-align: center; background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%); border: 2px solid #5bbdd6; padding: 25px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0, 102, 204, 0.06); transition: var(--transition);">
+                        <div class="location-icon" style="font-size: 32px; margin-bottom: 10px;">📍</div>
+                        <h4 style="font-size: 14px; font-weight: 800; color: #ff6633; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; border-bottom: none; padding-bottom: 0;">Bekasi, Jawa Barat</h4>
+                        <h3 style="font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 12px;">LPK Jabung Makmur</h3>
+                        <p style="font-size: 13px; color: var(--text-dark); font-weight: 500; line-height: 1.5; margin-bottom: 18px; max-width: 480px; margin-left: auto; margin-right: auto;">
+                            @if($current_locale === 'en')
+                                LPK Jabung Makmur in Bekasi is the official exam center for J-Cert in Indonesia.
+                            @elseif($current_locale === 'ja')
+                                ブカシのLPK Jabung Makmurは、インドネシアにおけるJ-Certの公式試験会場です。
+                            @else
+                                LPK Jabung Makmur di Bekasi merupakan lokasi tempat ujian resmi J-Cert di Indonesia.
+                            @endif
+                        </p>
+                        <a href="{{ route('locations', ['locale' => $current_locale]) }}" class="btn btn-primary" style="background-color: var(--primary); border-color: var(--primary); font-weight: 700; padding: 8px 20px; border-radius: 6px; font-size: 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; color: white;">
+                            @if($current_locale === 'en') View Location Details @elseif($current_locale === 'ja') 会場詳細を見る @else Lihat Detail Lokasi @endif &raquo;
+                        </a>
                     </div>
                 </div>
             </div>
@@ -299,29 +264,7 @@
                 </div>
             </div>
 
-            <div class="col-bottom col-downloads">
-                <div class="widget-box">
-                    <div class="widget-header">
-                        <h3>
-                            @if($current_locale === 'en') Download Practice Tests @elseif($current_locale === 'ja') 試験サンプル問題 @else Unduh Materi Contoh Soal @endif
-                        </h3>
-                    </div>
-                    <div class="widget-content downloads-content">
-                        <div class="teacher-mascot" style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border-color);">
-                            <div class="teacher-avatar" style="font-size: 26px;">👩‍🏫</div>
-                            <div class="teacher-bubble" style="background-color: #faf8f5; border: 1px solid var(--border-color); padding: 5px 10px; border-radius: 10px; font-size: 11px; font-weight: bold; color: var(--accent);">
-                                @if($current_locale === 'en') Let's pass the exam! @elseif($current_locale === 'ja') 合格しましょう！ @else Ayo Lulus Ujian! @endif
-                            </div>
-                        </div>
-                        <ul class="download-links" style="list-style: none; display: flex; flex-direction: column; gap: 6px;">
-                            <li><a href="#" class="dl-link" style="font-size: 12px; color: var(--primary-light); font-weight: 500;"><span class="dl-icon">📥</span> @if($current_locale === 'en') Practice Questions Master @elseif($current_locale === 'ja') マスター級サンプル問題 @else Contoh Soal Master (N1) @endif</a></li>
-                            <li><a href="#" class="dl-link" style="font-size: 12px; color: var(--primary-light); font-weight: 500;"><span class="dl-icon">📥</span> @if($current_locale === 'en') Practice Questions B Level @elseif($current_locale === 'ja') B級サンプル問題 @else Contoh Soal B Level (N2) @endif</a></li>
-                            <li><a href="#" class="dl-link" style="font-size: 12px; color: var(--primary-light); font-weight: 500;"><span class="dl-icon">📥</span> @if($current_locale === 'en') Practice Questions C Level @elseif($current_locale === 'ja') C級サンプル問題 @else Contoh Soal C Level (N3) @endif</a></li>
-                            <li><a href="#" class="dl-link" style="font-size: 12px; color: var(--primary-light); font-weight: 500;"><span class="dl-icon">📥</span> @if($current_locale === 'en') Practice Questions D Level @elseif($current_locale === 'ja') D級サンプル問題 @else Contoh Soal D Level (N4/N5) @endif</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+
         </div>
     </div>
 </div>

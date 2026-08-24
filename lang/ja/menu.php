@@ -21,7 +21,3 @@ return [
     'menit' => '分',
     'informasi_tambahan' => '追加情報',
 ];
-    'total_waktu' => '合計時間',
-    'menit' => '分',
-    'informasi_tambahan' => '追加情報',
-];

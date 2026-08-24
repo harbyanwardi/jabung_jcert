@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class ExamLocation extends Model
 {
     use \Spatie\Translatable\HasTranslations;
+    use \App\Models\Traits\AutoTranslates;
 
     protected $fillable = [
         'location_name',
